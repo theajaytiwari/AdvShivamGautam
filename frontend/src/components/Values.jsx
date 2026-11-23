@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { Plus } from 'lucide-react';
-import { LogoMark } from './Navbar';
 import { siteData } from '../data/content';
 
 export default function Values() {
@@ -14,13 +13,6 @@ export default function Values() {
           
           {/* Left Column: Interactive Tab Selection */}
           <div className="lg:col-span-6">
-            <div className="flex items-center gap-2.5 mb-8 text-white/90">
-              <LogoMark className="w-3.5 h-3.5 text-white" />
-              <span className="text-xs uppercase tracking-wider font-medium text-white/90">
-                {siteData.values.badge}
-              </span>
-            </div>
-
             <h2 className="text-3xl sm:text-4xl font-normal tracking-tight text-white leading-tight mb-14 max-w-md">
               {siteData.values.heading}
             </h2>

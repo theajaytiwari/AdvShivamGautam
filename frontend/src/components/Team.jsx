@@ -1,5 +1,4 @@
 import React from 'react';
-import { LogoMark } from './Navbar';
 import { siteData } from '../data/content';
 
 export default function Team() {
@@ -19,14 +18,6 @@ export default function Team() {
       {/* Content Overlay - Left Aligned */}
       <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-12 lg:px-16 py-20 w-full">
         <div className="max-w-2xl">
-          
-          <div className="flex items-center gap-2.5 mb-6 text-white/90">
-            <LogoMark className="w-3.5 h-3.5 text-white" />
-            <span className="text-xs uppercase tracking-wider font-medium text-white/90">
-              {siteData.team.badge}
-            </span>
-          </div>
-
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-white leading-tight mb-8">
             {siteData.team.heading}
           </h2>

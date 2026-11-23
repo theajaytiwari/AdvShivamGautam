@@ -34,24 +34,12 @@ export default function About({ onOpenConsultation }) {
 
         <div ref={sectionRef} className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
 
-          {/* Left Column: Badge & Giant Statement Headline */}
+          {/* Left Column: Giant Statement Headline */}
           <div className="lg:col-span-8 text-center lg:text-left">
-            {/* Badge — no logo, just text */}
-            <div
-              className={`${base} ${visible ? shown : hidden}`}
-              style={{ transitionDelay: '0ms' }}
-            >
-              <div className="flex items-center gap-2.5 mb-8 text-white/90">
-                <span className="text-xs uppercase tracking-wider font-medium text-white/90">
-                  {siteData.about.badge}
-                </span>
-              </div>
-            </div>
-
             {/* Headline */}
             <div
               className={`${base} ${visible ? shown : hidden}`}
-              style={{ transitionDelay: '120ms' }}
+              style={{ transitionDelay: '0ms' }}
             >
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight text-white leading-[1.2] max-w-3xl">
                 {siteData.about.heading}

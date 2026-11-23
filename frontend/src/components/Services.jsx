@@ -1,5 +1,4 @@
 import React from 'react';
-import { LogoMark } from './Navbar';
 import { siteData } from '../data/content';
 
 export default function Services({ onOpenConsultation }) {
@@ -8,12 +7,6 @@ export default function Services({ onOpenConsultation }) {
       
       {/* Section Header */}
       <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-16 pt-24 pb-16">
-        <div className="flex items-center gap-2.5 mb-4 text-white/90">
-          <LogoMark className="w-3.5 h-3.5 text-white" />
-          <span className="text-xs uppercase tracking-wider font-medium text-white/90">
-            {siteData.services.badge}
-          </span>
-        </div>
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight text-white max-w-2xl">
           {siteData.services.heading}
         </h2>
