@@ -6,11 +6,11 @@ export const siteData = {
     tagline: "Dedicated to Justice. Relentless in Court.",
     phone: "+918770113680",
     phoneDisplay: "+91 877 011 3680",
-    email: "chambers@advshivamgautam.in",
-    address: "Chamber No. 42, Supreme Court Bar Association, Tilak Marg, New Delhi 110001",
+    email: "gautamshivam62@gmail.com",
+    address: "Police Line, Jabalpur",
     officeHours: "Monday – Saturday: 10:00 AM – 8:00 PM"
   },
-  
+
   navigation: [
     { label: "HOME", href: "#hero" },
     { label: "ABOUT ME", href: "#about" },
@@ -20,7 +20,7 @@ export const siteData = {
   ],
 
   hero: {
-    badge: "ADVOCATE • SUPREME COURT OF INDIA",
+    badge: "Advocate - Supreme Court of India",
     title: "Advocating for justice",
     subtitle: "Strategic appellate litigation and constitutional defense before the Supreme Court of India.",
     cta: "SCHEDULE A CONSULTATION",
@@ -29,7 +29,7 @@ export const siteData = {
       { id: 2, label: "Transparency" },
       { id: 3, label: "Dedication" }
     ],
-    image: "/adv-shivam-gautam.jpg"
+    image: "/adv-shivam-hero-v2.jpg"
   },
 
   about: {
@@ -75,7 +75,7 @@ export const siteData = {
         id: "integrity",
         title: "Integrity",
         shortDesc: "I believe in uncompromising honesty, ethical conduct, and accountability. Every argument placed before the Bench is grounded in meticulous law, rigorous precedent, and absolute credibility.",
-        image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=80"
+        image: "/values-integrity.jpg"
       },
       {
         id: "transparency",
@@ -87,7 +87,7 @@ export const siteData = {
         id: "dedication",
         title: "Dedication",
         shortDesc: "Unwavering commitment to client advocacy. Every matter receives deep personal attention, exhaustive case preparation, and persuasive oral argument.",
-        image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80"
+        image: "/values-dedication.jpg"
       }
     ]
   },
@@ -110,15 +110,16 @@ export const siteData = {
     heading: "Need Supreme Court Legal Representation?",
     description: "Schedule a consultation directly with Advocate Shivam Gautam to discuss your case strategy, appeal merits, or urgent judicial remedy before the Supreme Court of India.",
     cta: "SCHEDULE A CONSULTATION",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1000&q=80"
+    image: "/cta-justice.jpg"
   },
 
   footer: {
     description: "Chambers of Advocate Shivam Gautam. Dedicated appellate advocacy and legal counsel before the Supreme Court of India and appellate tribunals.",
-    addressLine1: "Chamber 42, Supreme Court Bar Association",
-    addressLine2: "Tilak Marg, New Delhi 110001, India",
+    addressLine1: "Police Line",
+    addressLine2: "Jabalpur",
     phone: "+91 877 011 3680",
-    email: "info@advshivamgautam.in",
+    email: "gautamshivam62@gmail.com",
+    instagramUrl: "https://www.instagram.com/advshivam62/?utm_source=ig_web_button_share_sheet",
     linksCol1: [
       { label: "HOME", href: "#hero" },
       { label: "ABOUT ME", href: "#about" },
@@ -129,7 +130,7 @@ export const siteData = {
     linksCol2: [
       { label: "SUPREME COURT PRACTICE", href: "#services" },
       { label: "WRIT PETITIONS", href: "#services" },
-      { label: "CONTACT", href: "#footer" },
+      { label: "CONTACT", href: "https://www.instagram.com/advshivam62/?utm_source=ig_web_button_share_sheet", external: true },
       { label: "CONSULTATION", href: "#hero" },
       { label: "BCI DISCLAIMER", href: "#hero" }
     ],

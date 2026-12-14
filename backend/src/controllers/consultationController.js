@@ -6,10 +6,10 @@ export const submitConsultation = async (req, res) => {
     const { fullName, email, phone, caseType, courtJurisdiction, urgency, description } = req.body;
 
     // Basic validation
-    if (!fullName || !email || !phone || !description) {
+    if (!fullName || !email || !phone) {
       return res.status(400).json({
         success: false,
-        message: 'Please provide full name, email, phone, and brief case details.'
+        message: 'Please provide full name, email, and phone number.'
       });
     }
 
@@ -21,7 +21,7 @@ export const submitConsultation = async (req, res) => {
       caseType: caseType || 'General Consultation',
       courtJurisdiction: courtJurisdiction || 'Supreme Court of India',
       urgency: urgency || 'Standard',
-      description,
+      description: description || '',
       status: 'Pending Review',
       createdAt: new Date().toISOString()
     };

@@ -12,10 +12,31 @@
 
 /* Custom Geometric Arcs Watermark for Hero */
 .bg-arc-pattern {
-  background-image: 
+  background-image:
     radial-gradient(circle at -20% 50%, rgba(255, 255, 255, 0.05) 0%, transparent 60%),
     radial-gradient(circle at 10% -20%, rgba(255, 255, 255, 0.04) 0%, transparent 50%),
     radial-gradient(circle at 120% 120%, rgba(255, 255, 255, 0.03) 0%, transparent 60%);
+}
+
+/* Subtle Cutout Edge Feathering & Left-Column Fade */
+.hero-left-fade {
+  background: linear-gradient(
+    to right,
+    rgba(19, 44, 34, 0) 0%,
+    rgba(19, 44, 34, 0.55) 55%,
+    #132c22 100%
+  );
+}
+
+.hero-portrait-feather {
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, black 12%, black 100%),
+    linear-gradient(to bottom, transparent 0%, black 10%, black 92%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 0%, black 12%, black 100%),
+    linear-gradient(to bottom, transparent 0%, black 10%, black 92%, transparent 100%);
+  mask-composite: intersect;
 }
 
 /* Light, Airy Glass Capsule Button */
@@ -34,34 +55,116 @@
   box-shadow: 0 6px 24px -2px rgba(0, 0, 0, 0.45);
 }
 
+/* Premium Liquid Glass Modal Surface */
+.liquid-glass-modal {
+  background: linear-gradient(145deg,
+      rgba(255, 255, 255, 0.14) 0%,
+      rgba(255, 255, 255, 0.05) 50%,
+      rgba(19, 44, 34, 0.20) 100%);
+  backdrop-filter: blur(22px) saturate(165%);
+  -webkit-backdrop-filter: blur(22px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.30),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.08),
+    0 24px 56px -14px rgba(0, 0, 0, 0.55);
+}
+
+.liquid-glass-input {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10);
+  transition: all 0.25s ease;
+}
+
+.liquid-glass-input:focus {
+  background: rgba(255, 255, 255, 0.10);
+  border-color: rgba(52, 211, 153, 0.5);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 0 0 3px rgba(52, 211, 153, 0.12);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 /* ── Hero Photo: subtle Ken-Burns zoom-out on page load ── */
 @keyframes heroZoomOut {
-  0%   { transform: scale(1.06); }
-  100% { transform: scale(1);    }
+  0% {
+    transform: scale(1.06);
+  }
+
+  100% {
+    transform: scale(1);
+  }
 }
+
 .animate-hero-zoom {
   animation: heroZoomOut 7s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
 }
 
 /* ── Shared fade-up for text & badges ── */
 @keyframes fadeUp {
-  0%   { opacity: 0; transform: translateY(22px); }
-  100% { opacity: 1; transform: translateY(0);    }
+  0% {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* Text elements – staggered */
-.hero-fade-1 { opacity: 0; animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards; }
-.hero-fade-2 { opacity: 0; animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.35s forwards; }
-.hero-fade-3 { opacity: 0; animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.55s forwards; }
-.hero-fade-4 { opacity: 0; animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.75s forwards; }
+.hero-fade-1 {
+  opacity: 0;
+  animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards;
+}
+
+.hero-fade-2 {
+  opacity: 0;
+  animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.35s forwards;
+}
+
+.hero-fade-3 {
+  opacity: 0;
+  animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.55s forwards;
+}
+
+.hero-fade-4 {
+  opacity: 0;
+  animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.75s forwards;
+}
 
 /* Pill badges – same fadeUp, delayed a bit more */
-.hero-badge-1 { opacity: 0; animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.55s forwards; }
-.hero-badge-2 { opacity: 0; animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.70s forwards; }
-.hero-badge-3 { opacity: 0; animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.85s forwards; }
+.hero-badge-1 {
+  opacity: 0;
+  animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.55s forwards;
+}
+
+.hero-badge-2 {
+  opacity: 0;
+  animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.70s forwards;
+}
+
+.hero-badge-3 {
+  opacity: 0;
+  animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.85s forwards;
+}
 
 /* keep the class name so no JSX breakage */
-.animate-liquid-together { /* handled by hero-badge-* */ }
+.animate-liquid-together {
+  /* handled by hero-badge-* */
+}
 
 /* Custom Scrollbar - Matching Exact 14px Thickness & Inset Pill from Screenshot */
 html {
@@ -71,15 +174,18 @@ html {
 ::-webkit-scrollbar {
   width: 14px;
 }
+
 ::-webkit-scrollbar-track {
   background: #2a2a2a;
 }
+
 ::-webkit-scrollbar-thumb {
   background-color: #ffffff;
   border-radius: 9999px;
   border: 2.5px solid #2a2a2a;
   background-clip: padding-box;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background-color: #e5e5e5;
   border: 2.5px solid #2a2a2a;

@@ -52,16 +52,16 @@ export default function Navbar({ onOpenConsultation }) {
         }}
       />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 h-14 flex items-center justify-between">
         
         {/* Brand / Logo - Advocate Shivam Gautam */}
         <a href="#hero" className="flex items-center gap-2.5 group">
           <img
             src="/logo.png"
             alt="Shivam Gautam Logo"
-            className="w-9 h-9 object-contain group-hover:opacity-80 transition-opacity duration-300"
+            className="w-7 h-7 object-contain group-hover:opacity-80 transition-opacity duration-300"
           />
-          <span className="font-bold tracking-tight text-base sm:text-lg text-white uppercase flex items-center">
+          <span className="font-bold tracking-tight text-sm sm:text-base text-white uppercase flex items-center">
             SHIVAM GAUTAM
           </span>
         </a>
@@ -96,7 +96,7 @@ export default function Navbar({ onOpenConsultation }) {
         <div className="hidden md:flex items-center">
           <button
             onClick={onOpenConsultation}
-            className="px-6 py-2.5 bg-white text-black text-xs font-semibold uppercase tracking-wider rounded-full hover:bg-neutral-200 transition-all transform hover:scale-[1.02] active:scale-[0.98]"
+            className="px-5 py-2 bg-white text-black text-xs font-semibold uppercase tracking-wider rounded-full hover:bg-neutral-200 transition-all transform hover:scale-[1.02] active:scale-[0.98]"
           >
             LET'S TALK
           </button>

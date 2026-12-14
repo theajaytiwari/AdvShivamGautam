@@ -8,31 +8,32 @@ export default function Values() {
   return (
     <section id="values" className="bg-[#0C0D0D] border-b border-white/10 py-24 sm:py-32">
       <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-16">
-        
+
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          
+
           {/* Left Column: Interactive Tab Selection */}
           <div className="lg:col-span-6">
             <h2 className="text-3xl sm:text-4xl font-normal tracking-tight text-white leading-tight mb-14 max-w-md">
               {siteData.values.heading}
             </h2>
 
-            {/* Selectable Values List (Matching Screenshot 4) */}
-            <div className="space-y-6">
+            {/* Selectable Values List */}
+            <div className="flex flex-col items-start space-y-6">
               {siteData.values.items.map((item) => {
                 const isActive = activeValue.id === item.id;
                 return (
                   <button
                     key={item.id}
+                    type="button"
                     onClick={() => setActiveValue(item)}
-                    className="block text-left w-full group transition-all duration-300"
+                    className="p-0 m-0 border-0 bg-transparent text-left w-full group transition-all duration-300"
                   >
                     <span
-                      className={`text-4xl sm:text-5xl font-normal tracking-tight transition-colors duration-300 ${
-                        isActive
+                      className={`block text-4xl sm:text-5xl font-normal leading-[1.1] tracking-tight transition-colors duration-300 ${item.id === 'transparency' ? 'translate-x-[-7px]' : ''
+                        } ${isActive
                           ? 'text-white'
                           : 'text-white/30 group-hover:text-white/60'
-                      }`}
+                        }`}
                     >
                       {item.title}
                     </span>
@@ -44,11 +45,15 @@ export default function Values() {
 
           {/* Right Column: Office Image with Floating White Card */}
           <div className="lg:col-span-6 relative">
-            <div className="relative aspect-[4/3] rounded-sm overflow-hidden bg-neutral-900 border border-white/10">
+            <div className="relative aspect-[4/4] sm:aspect-[5/4] rounded-sm overflow-hidden bg-neutral-900 border border-white/10">
               <img
                 src={activeValue.image}
                 alt={activeValue.title}
-                className="w-full h-full object-cover filter brightness-90 transition-all duration-500"
+                className={`w-full h-full object-cover filter brightness-90 ${
+                  activeValue.id === 'dedication'
+                    ? 'object-[center_68%]'
+                    : 'object-[center_35%]'
+                }`}
               />
               <div className="absolute inset-0 bg-black/20" />
 

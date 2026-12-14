@@ -1,6 +1,5 @@
 import React from 'react';
 import { Instagram, Youtube, Twitter, Linkedin } from 'lucide-react';
-import { LogoMark } from './Navbar';
 import { siteData } from '../data/content';
 
 export default function Footer() {
@@ -15,7 +14,11 @@ export default function Footer() {
           <div className="md:col-span-4 flex flex-col justify-between">
             <div>
               <div className="flex items-center gap-2.5 mb-6">
-                <LogoMark className="w-5 h-5 text-white" />
+                <img
+                  src="/logo.png"
+                  alt="Shivam Gautam Logo"
+                  className="w-7 h-7 object-contain"
+                />
                 <span className="font-bold tracking-tight text-lg uppercase flex items-center">
                   SHIVAM GAUTAM
                 </span>
@@ -28,7 +31,9 @@ export default function Footer() {
             {/* Social Icons (Rounded Outlines) */}
             <div className="flex items-center gap-3">
               <a
-                href="#footer"
+                href={siteData.footer.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Instagram"
                 className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white/80 hover:text-white hover:border-white transition-colors"
               >
@@ -76,6 +81,8 @@ export default function Footer() {
                 <a
                   key={link.label}
                   href={link.href}
+                  target={link.external ? "_blank" : undefined}
+                  rel={link.external ? "noopener noreferrer" : undefined}
                   className="block text-xs uppercase tracking-wider text-white/70 hover:text-white transition-colors font-medium"
                 >
                   {link.label}

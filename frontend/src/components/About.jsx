@@ -48,7 +48,7 @@ export default function About({ onOpenConsultation }) {
           </div>
 
           {/* Right Column: Bio & Button */}
-          <div className="lg:col-span-4 flex flex-col justify-between pt-2 lg:pt-14">
+          <div className="lg:col-span-4 flex flex-col justify-between lg:pt-1">
             {/* Description */}
             <div
               className={`${base} ${visible ? shown : hidden}`}
