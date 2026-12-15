@@ -45,14 +45,16 @@ export default function Values() {
 
           {/* Right Column: Office Image with Floating White Card */}
           <div className="lg:col-span-6 relative">
-            <div className="relative aspect-[4/4] sm:aspect-[5/4] rounded-sm overflow-hidden bg-neutral-900 border border-white/10">
+            <div className="relative aspect-[4/4] sm:aspect-[5/4] rounded-sm overflow-hidden bg-gradient-to-br from-[#0f1f18] via-[#111312] to-[#0a0b0b] border border-white/10">
               <img
                 src={activeValue.image}
                 alt={activeValue.title}
-                className={`w-full h-full object-cover filter brightness-90 ${
-                  activeValue.id === 'dedication'
-                    ? 'object-[center_68%]'
-                    : 'object-[center_35%]'
+                className={`w-full h-full ${
+                  activeValue.id === 'transparency'
+                    ? 'object-contain p-6 pb-28 sm:pb-36 filter drop-shadow-[0_12px_28px_rgba(0,0,0,0.65)]'
+                    : activeValue.id === 'dedication'
+                    ? 'object-cover object-[center_68%] filter brightness-90'
+                    : 'object-cover object-[center_35%] filter brightness-90'
                 }`}
               />
               <div className="absolute inset-0 bg-black/20" />

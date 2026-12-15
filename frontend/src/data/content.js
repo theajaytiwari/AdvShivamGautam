@@ -81,7 +81,7 @@ export const siteData = {
         id: "transparency",
         title: "Transparency",
         shortDesc: "Complete clarity on legal merits, procedural timelines, and case realities. Clients receive unvarnished legal opinions so they can make informed decisions at every stage.",
-        image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+        image: "/values-transparency.png"
       },
       {
         id: "dedication",
